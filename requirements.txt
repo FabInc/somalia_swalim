@@ -1,0 +1,2 @@
+# The scraper only uses the Python standard library; this file is kept so that
+# `pip install -r requirements.txt` is a no-op for convenience.
